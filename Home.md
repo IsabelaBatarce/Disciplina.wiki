@@ -29,3 +29,7 @@ Atualização realizada com sucesso
 *4 Deve ser apresentado um erro caso o aluno tente alterar uma disciplina inexistente.
 *5 As Tabelas AlunosDisciplinas e Disciplinas são as únicas tabelas a serem lidas.
 *6 O grupo escolhe entre ler as informações dos arquivos e gravar em tempo de execução ou sempre realizar a leitura dos arquivos. Pode manter uma cópia na memória ou não.
+
+##Novas Tabelas do Sistema
+AlunosDisciplinas.txt
+RA,CódigodaDisciplina,Semestre,Nota,Faltas
